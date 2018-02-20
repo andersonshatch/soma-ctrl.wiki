@@ -4,7 +4,6 @@ Config example:
 
 customize:
   cover.blind:
-    scan_interval: 1800
     homebridge_cover_type: rollershutter
     homebridge_battery_source: sensor.blind_battery
 
