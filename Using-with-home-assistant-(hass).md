@@ -20,7 +20,7 @@ sensor:
 
 
 shell_command:
-  set_blind_position: '/usr/local/bin/node ~/.homeassistant/soma-btle-blind-controller/index.js RISEnnn {{position}}'
+  set_blind_position: '/usr/local/bin/node /full/path/to/.homeassistant/soma-btle-blind-controller/index.js RISEnnn {{position}}'
 
 
 cover:
