@@ -3,15 +3,18 @@ After installing soma-ctrl, if you want it to start automatically, you'll need t
 Create a file at /etc/systemd/system/somactrl.service with the following contents:
 
 ```
-[Unit]  
+[Unit]                                                                                                                                                                    
 Description=somactrl
+BindsTo=bluetooth.service
+PartOf=bluetooth.service
+After=bluetooth.service
 
-[Service]  
+[Service]                                                                                                                                                                 
 ExecStart=/usr/local/bin/somactrl --url <put_url_to_broker_here> -plus-any-other-options
 Restart=always
 
-[Install]  
-WantedBy=multi-user.target 
+[Install]                                                                                                                                                                 
+WantedBy=multi-user.target bluetooth.service
 ```
 
 Replace the path to somactrl with the full path for your machine (you can find it by running `which somactrl`) and add any additional arguments you may need there too.
